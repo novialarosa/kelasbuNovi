@@ -61,7 +61,7 @@
             <div class="mt-6 bg-blue-600/20 border-2 border-blue-400 rounded-lg p-6 backdrop-blur-sm">
                 <div class="mb-6">
                     <h3 class="text-xl font-bold text-blue-300 mb-4">📝 Nama Kelompok</h3>
-                    <input type="text" id="group-name" class="input-field w-full p-3 rounded-lg bg-gray-800 border-2 border-gray-600 focus:border-blue-400 focus:outline-none text-center text-lg font-bold" placeholder="Masukkan nama kelompok (contoh: Super Math, MathEdu VIII, Tim Matematika, dll.)">
+                    <input type="text" id="group-name" class="input-field w-full p-3 rounded-lg bg-gray-800 border-2 border-gray-600 focus:border-blue-400 focus:outline-none text-center text-lg font-bold" placeholder="Masukkan nama kelompok (contoh: Super Math, MathEdu Kelas VIII, Tim Matematika, dll.)">
                 </div>
                 <h3 class="text-xl font-bold text-blue-300 mb-4">👥 Anggota Kelompok</h3>
                 <div class="grid md:grid-cols-5 gap-4">
@@ -115,7 +115,7 @@
                 <div>
                     <div class="bg-red-600/20 border-2 border-red-400 rounded-lg p-6 mb-6">
                         <h3 class="text-2xl font-bold text-red-300 mb-4">🚨 MISI PENYELAMATAN 🚨</h3>
-                        <p class="text-lg mb-4">Seorang korban terjebak di lantai 3 sebuah gedung yang terbakar. Tim pemadam kebakaran harus segera bertindak, tetapi mobil crane harus diposisikan pada jarak aman dari gedung. Pertanyaannya, apakah tangga crane tersebut cukup panjang untuk menjangkau korban di lantai 3?</p>
+                        <p class="text-lg mb-4">Seorang korban terjebak di lantai 3 gedung yang terbakar! Tim pemadam kebakaran harus segera bertindak. Jarak aman mobil dari gedung sejauh 6 meter. Dan lantai tempat korban berada diperkirakan setinggi 8 meter. dan tangga yang dimiliki oleh mobil pemadam kebakaran sepanjang 10 meter.</p>
                         
                         <div class="space-y-4">
                             <div class="bg-white/10 rounded-lg p-4">
@@ -135,7 +135,7 @@
                     
                     <div class="bg-yellow-600/20 border-2 border-yellow-400 rounded-lg p-4">
                         <h4 class="font-bold text-yellow-300 mb-2">❓ PERTANYAAN UTAMA:</h4>
-                        <p class="text-lg">Berapa panjang tangga minimum yang dibutuhkan untuk mencapai korban dengan aman?</p>
+                        <p class="text-lg">Apakah tangga crane dari mobil pemadam kebakaran bisa mencapai tempat korban berada dan menyelamatkannya?</p>
                     </div>
                 </div>
                 
@@ -319,7 +319,7 @@
                                 </li>
                                 <li class="flex items-start">
                                     <span class="bg-green-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-1">3</span>
-                                    <span>Gunting <strong class="text-yellow-400">persegi dengan sisi ... kotak</strong> - silakan gunakan alat bantu untuk mengukurnya</span>
+                                    <span>Gunting <strong class="text-yellow-400">persegi dengan sisi sesuai dengan panjang sisi miring</strong> - silakan gunakan alat bantu untuk mengukurnya</span>
                                 </li>
                                 <li class="flex items-start">
                                     <span class="bg-green-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-1">4</span>
@@ -516,8 +516,10 @@
                                     </button>
                                     <div id="feedback-analysis" class="text-sm hidden"></div>
                                 </div>
-                            </div>
+                            </div>                            
                         </div>
+
+                        
                         
                         <!-- Visual Display -->
                         <div class="bg-gray-800/50 rounded-lg p-6">
@@ -564,13 +566,19 @@
                                     <span id="step3-progress-3" class="text-gray-400">3. Analisis</span>
                                 </div>
                             </div>
+                                <div class="bg-gray-600/20 border-2 border-gray-400 rounded-lg p-4 mt-4 ">
+         <div class="bg-white/10 rounded-lg p-4">
+                            <label class="block text-sm font-medium mb-2"> Coba deskripsikan hubungan antara luas Persegi Sisi Miring (c) terhadap luas Persegi Sisi Alas (a) dan Luas Persegi Sisi Tegak (b)</label>
+                            <textarea id="Deskripsi" class="input-field w-full p-3 rounded-lg bg-gray-800 border-2 border-gray-600 focus:border-blue-400 focus:outline-none h-20" placeholder="Hubungan Luas dari Sisi Miring dan Sisi ALas dan Tegak..."></textarea>
+                        </div>
+        </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Aktivitas Interaktif -->
                 <div class="bg-yellow-600/20 border-2 border-yellow-400 rounded-lg p-6">
-                    <h3 class="text-2xl font-bold mb-4 text-yellow-300">🧮 Aktivitas Interaktif - Setelah Eksperimen</h3>
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-300">🧮 Aktivitas Setelah Eksperimen</h3>
                     <p class="text-lg mb-6">Setelah menjawab pertanyaan berdasarkan hasil eksperimen, mari kita hitung:</p>
                     
                     <div class="space-y-4">
@@ -586,7 +594,7 @@
                         
                         <div class="bg-white/10 rounded-lg p-4">
                             <label class="block text-sm font-medium mb-2">3. Berapa hasil dari luas sisi alas + luas sisi tegak?</label>
-                            <input type="number" id="sum-squares" class="input-field w-full p-3 rounded-lg bg-gray-800 border-2 border-gray-600 focus:border-blue-400 focus:outline-none" placeholder="Jumlahkan hasil dari jawaban nomor 1 dan 2...">
+                            <input type="number" id="sum-squares" class="input-field w-full p-3 rounded-lg bg-gray-800 border-2 border-gray-600 focus:border-blue-400 focus:outline-none" placeholder="Jumlahkan hasil dari nomor 1 dan 2...">
                         </div>
                         
                         <div class="bg-white/10 rounded-lg p-4">
@@ -631,7 +639,7 @@
         <section id="step3" class="step-card bg-white/10 backdrop-blur-sm rounded-xl p-6 mb-8 opacity-50">
             <div class="flex items-center mb-6">
                 <div class="bg-green-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold mr-4">3</div>
-                <h2 class="text-3xl font-bold text-green-300">PENYELESAIAN MASALAH</h2>
+                <h2 class="text-3xl font-bold text-green-300">PENYELESAIAN MASALAH INTERAKTIF</h2>
             </div>
             
             <!-- Interactive Problem Solving -->
@@ -642,7 +650,7 @@
                 <div class="grid md:grid-cols-2 gap-8">
                     <!-- Interactive Input Panel -->
                     <div class="bg-white/10 rounded-lg p-6">
-                        <h4 class="text-xl font-bold mb-4 text-orange-300">🧮 Panel Perhitungan</h4>
+                        <h4 class="text-xl font-bold mb-4 text-orange-300">🧮 Panel Perhitungan Interaktif</h4>
                         
                         <!-- Data Input -->
                         <div class="space-y-4 mb-6">
@@ -1006,12 +1014,12 @@
                 document.getElementById('step3-progress-3').classList.add('text-green-400');
             } else {
                 let hints = [];
-                if (squareA !== 9) hints.push("Luas persegi sisi alas: 3 × 3 = 9 kotak");
-                if (squareB !== 16) hints.push("Luas persegi sisi tegak: 4 × 4 = 16 kotak");
-                if (sumSquares !== 25) hints.push("Total luas: 9 + 16 = 25 kotak");
-                if (squareC !== 25) hints.push("Luas persegi sisi miring harus sama dengan total = 25 kotak");
-                if (hypotenuseLength !== 5) hints.push("Panjang sisi miring: √25 = 5 kotak");
-                if (formulaA !== 'a' || formulaB !== 'b' || formulaC !== 'c') hints.push("Rumus: a² + b² = c²");
+                if (squareA !== 9) hints.push("Hitung luas persegi sisi alas");
+                if (squareB !== 16) hints.push("Hitung luas persegi sisi tegak");
+                if (sumSquares !== 25) hints.push("Total luas dari sisi alas + sisi tegak");
+                if (squareC !== 25) hints.push("Hasil kali sisi x sisi persegi sisi miring");
+                if (hypotenuseLength !== 5) hints.push("Berapa akar dari sisi miring");
+                if (formulaA !== 'a' || formulaB !== 'b' || formulaC !== 'c') hints.push("Hubungan antara a² , b² dan c²");
                 
                 feedback.innerHTML = `
                     <div class="bg-red-600/20 border-2 border-red-400 rounded-lg p-4">
@@ -1056,7 +1064,7 @@
                 
                 step3Progress = 1;
             } else {
-                feedback.innerHTML = '<p class="text-red-400">❌ Coba lagi! Hitung 3 × 3 = 9</p>';
+                feedback.innerHTML = '<p class="text-red-400">❌ Coba lagi! Hitung sisi x sisi = ...</p>';
             }
         }
         
@@ -1086,7 +1094,7 @@
                 
                 step3Progress = 2;
             } else {
-                feedback.innerHTML = '<p class="text-red-400">❌ Coba lagi! Hitung 4 × 4 = 16</p>';
+                feedback.innerHTML = '<p class="text-red-400">❌ Coba lagi! Hitung sisi x sisi = ...</p>';
             }
         }
         
@@ -1119,10 +1127,10 @@
                 proofCompleted = true;
             } else {
                 let hints = [];
-                if (sum !== 25) hints.push("Total luas: 9 + 16 = 25");
-                if (areaC !== 25) hints.push("Luas persegi sisi miring = 25 kotak");
-                if (hypCalc !== 25) hints.push("Akar dari 25");
-                if (hypResult !== 5) hints.push("√25 = 5");
+                if (sum !== 25) hints.push("Total luas: langkah A + langkah B = ...");
+                if (areaC !== 25) hints.push("Luas persegi sisi miring = ... kotak");
+                if (hypCalc !== 25) hints.push("Akar dari luas persegi sisi miring");
+                if (hypResult !== 5) hints.push("√luas persegei sisi miring = ...");
                 
                 feedback.innerHTML = `<p class="text-red-400">❌ Periksa kembali: ${hints.join(', ')}</p>`;
             }
